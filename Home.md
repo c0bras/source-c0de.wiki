@@ -5,7 +5,7 @@
 
 source-c0de is where I'm sharing all my thoughts on the everyday life, seen by a slightly different point of view: by code.
 
-What I mean "by code" is that I'm going to take what I see in a month (or maybe less, not decided yet) and I'm going to create an analogy to some piece of code. 
+What I mean "by code" is that I'm going to take what I see in a complete month (or maybe less, not decided yet) and I'm going to create an analogy to some piece of code. 
 
 ## Why though?
 
